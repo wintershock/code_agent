@@ -72,7 +72,7 @@ pip install -r requirements.txt
 ```bash
 python main.py
 ```
-晨晨咪请看👇👇👇
+#晨晨咪请看👇👇👇
 ## 前端 Demo 运行指南
 面向尚未安装 Node.js/npm 的合作者，按照以下步骤即可在本地预览前端界面：
 
