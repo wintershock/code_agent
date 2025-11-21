@@ -72,6 +72,43 @@ pip install -r requirements.txt
 ```bash
 python main.py
 ```
+晨晨咪请看👇👇👇
+## 前端 Demo 运行指南
+面向尚未安装 Node.js/npm 的合作者，按照以下步骤即可在本地预览前端界面：
+
+### 1. 环境准备
+1. **安装 Node.js（自带 npm）**
+   - 访问 <https://nodejs.org/> 下载 LTS 版本（建议 18.x 或 20.x）。
+   - 安装向导中勾选 “Add to PATH”，完成后重新打开 PowerShell/终端。
+2. **（仅 Windows）解除脚本限制**
+   - PowerShell 以普通或管理员身份执行：
+     ```powershell
+     Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+     ```
+   - 输入 `Y` 确认，关闭并重新打开 PowerShell。
+3. **验证 npm 可用**
+   ```powershell
+   npm -v
+   node -v
+   ```
+
+### 2. 拉起前端开发服务器
+1. 进入前端目录：
+   ```powershell
+   Set-Location "d:\CSFC\7103 Data Mining\code_coach\CascadeProjects\windsurf-project\frontend"
+   ```
+2. 安装依赖：
+   ```powershell
+   npm install
+   ```
+3. 启动本地服务器：
+   ```powershell
+   npm run dev
+   ```
+   控制台会输出访问地址（默认 <http://localhost:5173/>）。
+4. 打开浏览器，访问日志中提示的地址即可看到 Demo 页面。
+
+> 如果后续需要停止服务，回到运行 `npm run dev` 的终端，按 **Ctrl + C** 即可。
 
 ## 项目进度
 当前正在进行第一天的架构设计，已完成：
